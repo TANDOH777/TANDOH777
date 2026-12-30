@@ -7,4 +7,4 @@ Computer Science student at GIMPA, Accra, Ghana. Expected graduation: 2028.
 - Project: InvestHub Ghana, an Android app (Java, XML, SQLite) that brings together investors, business ventures and grant opportunities
 - Project: [SmartWater System](https://github.com/TANDOH777/SmartWater_System), a team project for water shortage management
 
-[Website](https://tandoh777.github.io) · [LinkedIn](https://www.linkedin.com/in/yooku-ayeyi-tandoh-2a2818398) · tandohyooku@gmail.com
+[Website](https://tandoh777.github.io) · [LinkedIn](https://www.linkedin.com/in/yookutandoh) · tandohyooku@gmail.com
